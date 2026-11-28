@@ -7,6 +7,16 @@
   },
   "entries": [
     {
+      "internal_id": "GL-PERF-SLOW-SESSION-AGGREGATION",
+      "reader_title": "慢帧占比下降，为什么受卡顿影响的会话反而变多",
+      "canonical_reader_path": "GameLibrary/数据分析/指标设计/性能指标/慢帧占比下降，为什么受卡顿影响的会话反而变多.md",
+      "reader_body_status": "published",
+      "reader_sha256": "79a7f4fdb13928b0c4d8b982a47b2163d40e88c5052cf7f8ca0c572d753c588c",
+      "source_record": "管理档案/来源笔记/slow-session-aggregation-20261129.md",
+      "review": "管理档案/审稿/GL-PERF-SLOW-SESSION-AGGREGATION/20261129-review.md",
+      "materials_record": "管理档案/实验/慢帧与受影响会话/README.md"
+    },
+    {
       "internal_id": "GL-UI-GRAPHEME-EDITING",
       "reader_title": "游戏文本框退格时，怎样保住完整的组合字符",
       "canonical_reader_path": "GameLibrary/界面与体验/交互设计/文本输入/游戏文本框退格时，怎样保住完整的组合字符.md",
