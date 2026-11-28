@@ -1,0 +1,12 @@
+neither: past_return=1 wrong_window=1
+  present-enters g1 -> close-admission g1 -> callback-return g1 -> present-exits g1 -> detach-and-ack g1 -> attach g2 -> apply resize from g1 to g2
+generation-only: past_return=1 wrong_window=0
+  present-enters g1 -> close-admission g1 -> callback-return g1 -> present-exits g1 -> detach-and-ack g1 -> attach g2 -> drop resize g1
+ack-only: past_return=0 wrong_window=1
+  present-enters g1 -> close-admission g1 -> present-exits g1 -> detach-and-ack g1 -> callback-return g1 -> attach g2 -> apply resize from g1 to g2
+both: past_return=0 wrong_window=0
+  present-enters g1 -> close-admission g1 -> present-exits g1 -> detach-and-ack g1 -> callback-return g1 -> attach g2 -> drop resize g1
+idle-generation-only: past_return=0 wrong_window=0
+  close-admission g1 -> callback-return g1 -> detach-and-ack g1 -> attach g2 -> drop resize g1
+wait-graph: independent_gate=no_cycle synchronous_ui=cycle
+PASS

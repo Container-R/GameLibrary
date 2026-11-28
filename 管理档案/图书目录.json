@@ -7,6 +7,16 @@
   },
   "entries": [
     {
+      "internal_id": "GL-ANDROID-SURFACE-RENDERER-HANDOFF",
+      "reader_title": "Android 的 Surface 销毁时，怎样让渲染线程安全交接",
+      "canonical_reader_path": "GameLibrary/平台与发行/平台接入/移动平台/Android 的 Surface 销毁时，怎样让渲染线程安全交接.md",
+      "reader_body_status": "published",
+      "reader_sha256": "39acf9058731241e71520d54af7e0da6e0cea5b4ae60e95a02c378d6fe1825e9",
+      "source_record": "管理档案/来源笔记/android-surface-lifecycle-20261129.md",
+      "review": "管理档案/审稿/GL-ANDROID-SURFACE-RENDERER-HANDOFF/20261129-review.md",
+      "materials_record": "管理档案/实验/Android渲染Surface交接/README.md"
+    },
+    {
       "internal_id": "GL-UI-VARIABLE-ROW-SCROLL-ANCHOR",
       "reader_title": "可变行高列表更新时，怎样保住玩家的阅读位置",
       "canonical_reader_path": "GameLibrary/界面与体验/界面编程/列表与数据绑定/可变行高列表更新时，怎样保住玩家的阅读位置.md",
