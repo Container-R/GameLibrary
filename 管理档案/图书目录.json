@@ -7,6 +7,16 @@
   },
   "entries": [
     {
+      "internal_id": "GL-UI-GRAPHEME-EDITING",
+      "reader_title": "游戏文本框退格时，怎样保住完整的组合字符",
+      "canonical_reader_path": "GameLibrary/界面与体验/交互设计/文本输入/游戏文本框退格时，怎样保住完整的组合字符.md",
+      "reader_body_status": "published",
+      "reader_sha256": "340aae14df3a58698ba822b42d2a8674c53d8d25c23dd9c0ff0067b7b9ff3d27",
+      "source_record": "管理档案/来源笔记/grapheme-editing-20261129.md",
+      "review": "管理档案/审稿/GL-UI-GRAPHEME-EDITING/20261129-review.md",
+      "materials_record": "管理档案/实验/文本编辑的字素边界/README.md"
+    },
+    {
       "internal_id": "GL-ANDROID-SURFACE-RENDERER-HANDOFF",
       "reader_title": "Android 的 Surface 销毁时，怎样让渲染线程安全交接",
       "canonical_reader_path": "GameLibrary/平台与发行/平台接入/移动平台/Android 的 Surface 销毁时，怎样让渲染线程安全交接.md",

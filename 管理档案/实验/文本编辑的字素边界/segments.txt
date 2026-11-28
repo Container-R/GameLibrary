@@ -1,0 +1,8 @@
+node 24.22.3 icu 78.3 unicode 17.0
+combining [0,1,3] unit 58+65 scalar 58+65 cluster 58
+flag [0,1,5] unit 58+1f1ef+d83c scalar 58+1f1ef cluster 58
+zwj [0,1,6] unit 58+1f469+200d+d83d scalar 58+1f469+200d cluster 58
+modifier [0,1,5] unit 58+1f44d+d83c scalar 58+1f44d cluster 58
+three-RI [0,4,6] unit 1f1ef+1f1f5+d83c scalar 1f1ef+1f1f5 cluster 1f1ef+1f1f5
+prepend-RI [0,4,8] unit 1f1e7+1f1ef+1f1f5+d83c scalar 1f1e7+1f1ef+1f1f5 cluster 1f1e7+1f1ef
+delete-X-joins [0,4] unit 1f1ef+d83c scalar 1f1ef cluster 

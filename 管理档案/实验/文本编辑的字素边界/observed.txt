@@ -1,0 +1,38 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+text_server=ICU / HarfBuzz / Graphite (Built-in)
+combining mid=false whole=false left=1 result=58+65 caret=2
+  delete: 58 caret=1
+combining mid=false whole=true left=1 result=58 caret=1
+  delete: 58 caret=1
+combining mid=true whole=false left=2 result=58+65 caret=2
+  delete: 58+301 caret=1
+combining mid=true whole=true left=2 result=58+65 caret=2
+  delete: 58+301 caret=1
+flag mid=false whole=false left=1 result=58+1F1EF caret=2
+  delete: 58 caret=1
+flag mid=false whole=true left=1 result=58 caret=1
+  delete: 58 caret=1
+flag mid=true whole=false left=2 result=58+1F1EF caret=2
+  delete: 58+1F1F5 caret=1
+flag mid=true whole=true left=2 result=58+1F1EF caret=2
+  delete: 58+1F1F5 caret=1
+zwj mid=false whole=false left=1 result=58+1F469+200D caret=3
+  delete: 58 caret=1
+zwj mid=false whole=true left=1 result=58 caret=1
+  delete: 58 caret=1
+zwj mid=true whole=false left=3 result=58+1F469+200D caret=3
+  delete: 58+200D+1F527 caret=1
+zwj mid=true whole=true left=3 result=58+1F469+200D caret=3
+  delete: 58+200D+1F527 caret=1
+modifier mid=false whole=false left=1 result=58+1F44D caret=2
+  delete: 58 caret=1
+modifier mid=false whole=true left=1 result=58 caret=1
+  delete: 58 caret=1
+modifier mid=true whole=false left=2 result=58+1F44D caret=2
+  delete: 58+1F3FE caret=1
+modifier mid=true whole=true left=2 result=58+1F44D caret=2
+  delete: 58+1F3FE caret=1
+programmatic partial selection: 58+1F1F5+59
+programmatic full selection: 58+59
+PASS
