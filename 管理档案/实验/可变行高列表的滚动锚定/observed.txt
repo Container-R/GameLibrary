@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+baseline anchor=C top=120 scroll=132 offset=-12 max=252
+prepend without correction anchor=C top=168 scroll=132 offset=36 max=300
+prepend corrected anchor=C top=168 scroll=180 offset=-12 max=300
+late resize without correction anchor=C top=188 scroll=180 offset=8 max=320
+late resize corrected anchor=C top=188 scroll=200 offset=-12 max=320
+deleted C fallback D anchor=D top=188 scroll=132 offset=56 max=252
+tail trimmed target 132 clamped anchor=D top=188 scroll=108 offset=80 max=108
+append following end anchor=Y top=208 scroll=148 offset=60 max=148
+PASS
