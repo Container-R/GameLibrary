@@ -1,0 +1,8 @@
+A hinge (closed/ref-from-open): 0.667 0.667
+A free (wall/closed-ref/open-ref): 0.067 0.067 0.667
+A mid (live closed/live open/closed-ref both/local-reset): 0.867 0.667 0.867 0.200
+B hinge (closed/ref-from-open): 0.083 0.083
+B free (wall/closed-ref/open-ref): 0.483 0.483 0.083
+B mid (live closed/live open/closed-ref both/local-reset): 0.283 0.083 0.283 0.200
+weights XYZ: live closed (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1)) live open (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)) closed reference in both poses (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1))
+PASS

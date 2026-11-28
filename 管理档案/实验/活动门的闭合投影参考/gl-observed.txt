@@ -1,0 +1,13 @@
+GL_RENDERER: llvmpipe (LLVM 19.1.7, 256 bits)
+GL_VERSION: 4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1
+wall_edge 17 17 17
+closed_ref_edge 17 17 17
+wrong_open_ref_edge 170 170 170
+live_mid_closed 221 221 221
+live_mid_open 170 170 170
+closed_ref_open_mid 221 221 221
+door_b_ref_mid 72 72 72
+local_reset_mid 51 51 51
+axis_live_open 255 0 0
+axis_ref_open 0 255 0
+PASS

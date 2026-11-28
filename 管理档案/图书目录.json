@@ -7,6 +7,16 @@
   },
   "entries": [
     {
+      "internal_id": "GL-TA-DOOR-CLOSED-PROJECTION",
+      "reader_title": "墙上的花纹能跨过门缝，开门时怎样让它跟着门走",
+      "canonical_reader_path": "GameLibrary/技术美术/环境管线/纹理与材质/墙上的花纹能跨过门缝，开门时怎样让它跟着门走.md",
+      "reader_body_status": "published",
+      "reader_sha256": "195bd7ab2f669a7ad6b09d81d6e47eb011b5c0caf6c02534ff3193e3045a253a",
+      "source_record": "管理档案/来源笔记/door-closed-material-reference-20261129.md",
+      "review": "管理档案/审稿/GL-TA-DOOR-CLOSED-PROJECTION/20261129-review.md",
+      "materials_record": "管理档案/实验/活动门的闭合投影参考/README.md"
+    },
+    {
       "internal_id": "GL-PERF-SLOW-SESSION-AGGREGATION",
       "reader_title": "慢帧占比下降，为什么受卡顿影响的会话反而变多",
       "canonical_reader_path": "GameLibrary/数据分析/指标设计/性能指标/慢帧占比下降，为什么受卡顿影响的会话反而变多.md",
