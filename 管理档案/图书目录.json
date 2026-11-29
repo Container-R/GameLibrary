@@ -7,6 +7,16 @@
   },
   "entries": [
     {
+      "internal_id": "GL-ANIM-BONE-MASK-HAND",
+      "reader_title": "动画遮罩明明排除了手，为什么手还是跟着动",
+      "canonical_reader_path": "GameLibrary/角色动画/动画运行时/姿态叠加/动画遮罩明明排除了手，为什么手还是跟着动.md",
+      "reader_body_status": "published",
+      "reader_sha256": "8951b15e3914548a3d9e8c0e62f79837acb60397bee8b69d2f6cf179b3d264e0",
+      "source_record": "管理档案/来源笔记/手骨遮罩与父骨继承.md",
+      "review": "管理档案/审稿/GL-ANIM-BONE-MASK-HAND/20261129-review.md",
+      "materials_record": "管理档案/实验/手骨遮罩与父骨继承/README.md"
+    },
+    {
       "internal_id": "GL-ONLINE-REWARD-CLAIM-RETRY",
       "reader_title": "领取奖励时断线，怎样安全重试而不重复发放",
       "canonical_reader_path": "GameLibrary/网络与在线服务/在线服务/奖励发放/领取奖励时断线，怎样安全重试而不重复发放.md",
