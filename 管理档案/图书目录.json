@@ -7,6 +7,16 @@
   },
   "entries": [
     {
+      "internal_id": "GL-UX-DIRECTIONAL-FOCUS",
+      "reader_title": "手柄按右，为什么焦点会跳到斜上方",
+      "canonical_reader_path": "GameLibrary/界面与体验/交互设计/键盘与手柄导航/手柄按右，为什么焦点会跳到斜上方.md",
+      "reader_body_status": "published",
+      "reader_sha256": "6dccc3c8199b3d6303b324999ec7f1ec64a2aca9008a80b2eca958c60588be51",
+      "source_record": "管理档案/来源笔记/手柄方向与焦点邻接.md",
+      "review": "管理档案/审稿/GL-UX-DIRECTIONAL-FOCUS/20261129-review.md",
+      "materials_record": "管理档案/实验/手柄方向与焦点邻接/README.md"
+    },
+    {
       "internal_id": "GL-BUILD-ZIP-BYTE-IDENTITY",
       "reader_title": "资源文件没变，为什么两次打包的哈希不同",
       "canonical_reader_path": "GameLibrary/引擎与工具/构建发布/可复现构建/资源文件没变，为什么两次打包的哈希不同.md",

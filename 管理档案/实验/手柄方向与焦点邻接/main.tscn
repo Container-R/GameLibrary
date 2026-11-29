@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://lab.gd" id="1"]
+[node name="Probe" type="Control"]
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 160.0
+script = ExtResource("1")
