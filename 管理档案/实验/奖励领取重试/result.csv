@@ -1,0 +1,8 @@
+SQLite 3.53.1
+case,result,receipt_rows,balance
+rollback_before_inventory,-,0,0
+commit_response_lost,-,1,10
+retry_different_attempt_and_catalog,existing:1/10,1,10
+second_writer_busy_before_commit,-,1,10
+next_period_committed,new:2/12,2,22
+retry_after_busy,existing:2/12,2,22
