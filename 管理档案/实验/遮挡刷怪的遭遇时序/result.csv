@@ -1,0 +1,9 @@
+case,commit_s,route_m,reveal_m,partial_m,cue_s,contact_s,warning_s,contact_ok,warning_ok,status
+early_reveal,0.000000,12.000000,6.000000,,2.500000,4.500000,2.000000,True,True,timed
+late_reveal,0.000000,12.000000,10.000000,,3.833333,4.500000,0.666667,True,False,timed
+late_reveal_delayed,1.000000,12.000000,10.000000,,4.833333,5.500000,0.666667,True,False,timed
+shortcut,0.000000,4.500000,0.300000,,0.600000,2.000000,1.400000,False,True,timed
+detour,0.000000,30.000000,9.000000,,3.500000,10.500000,7.000000,False,True,timed
+partial_locked,0.000000,,,2.000000,,,,False,False,partial
+delayed_commit,2.000000,12.000000,6.000000,,4.500000,6.500000,2.000000,False,True,timed
+visible_to_second_view,0.000000,12.000000,6.000000,,,,,False,False,visible
