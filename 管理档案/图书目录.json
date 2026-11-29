@@ -7,6 +7,16 @@
   },
   "entries": [
     {
+      "internal_id": "GL-BUILD-ZIP-BYTE-IDENTITY",
+      "reader_title": "资源文件没变，为什么两次打包的哈希不同",
+      "canonical_reader_path": "GameLibrary/引擎与工具/构建发布/可复现构建/资源文件没变，为什么两次打包的哈希不同.md",
+      "reader_body_status": "published",
+      "reader_sha256": "56d2757e93744db8cd4ca4886587d0984ee9917cb2bcf66172eb2c95724e4867",
+      "source_record": "管理档案/来源笔记/ZIP归档的字节一致性.md",
+      "review": "管理档案/审稿/GL-BUILD-ZIP-BYTE-IDENTITY/20261129-review.md",
+      "materials_record": "管理档案/实验/ZIP归档的字节一致性/README.md"
+    },
+    {
       "internal_id": "GL-LEVEL-ENCOUNTER-CUE-ETA",
       "reader_title": "刷怪点藏在墙后，为什么敌人还是会来得太早或太晚",
       "canonical_reader_path": "GameLibrary/游戏设计/关卡设计/遭遇设计/刷怪点藏在墙后，为什么敌人还是会来得太早或太晚.md",

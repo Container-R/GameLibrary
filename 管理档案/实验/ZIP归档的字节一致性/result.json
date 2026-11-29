@@ -1,0 +1,301 @@
+{
+  "baseline": {
+    "attrs": {
+      "assets/ambient.txt": {
+        "compression": 0,
+        "offset": 0,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100644"
+      },
+      "tools/verify.sh": {
+        "compression": 0,
+        "offset": 208,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100755"
+      }
+    },
+    "byte_delta_offsets": null,
+    "bytes": 415,
+    "member_sha256": {
+      "assets/ambient.txt": "dde467327e34718f6121078e7fc623a6221799395f31bd03ecd2b9d66621cbcb",
+      "tools/verify.sh": "9ab8fabc8c72bfa0416414631e26bd71b01f9dfae98dcf4656b1e2d78307876a"
+    },
+    "order": [
+      "assets/ambient.txt",
+      "tools/verify.sh"
+    ],
+    "same_member_payload": true,
+    "sha256": "9867081469742b79027c654b3e91942b395d687f9ae2ac7ee3e13c936b2fe4b6"
+  },
+  "compression_only": {
+    "attrs": {
+      "assets/ambient.txt": {
+        "compression": 8,
+        "offset": 0,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100644"
+      },
+      "tools/verify.sh": {
+        "compression": 8,
+        "offset": 58,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100755"
+      }
+    },
+    "byte_delta_offsets": null,
+    "bytes": 267,
+    "member_sha256": {
+      "assets/ambient.txt": "dde467327e34718f6121078e7fc623a6221799395f31bd03ecd2b9d66621cbcb",
+      "tools/verify.sh": "9ab8fabc8c72bfa0416414631e26bd71b01f9dfae98dcf4656b1e2d78307876a"
+    },
+    "order": [
+      "assets/ambient.txt",
+      "tools/verify.sh"
+    ],
+    "same_member_payload": true,
+    "sha256": "abd95d7366626df35ab16654c7a642e4d5e762dde6c62d19ae8eca794fd2916a"
+  },
+  "mode_only": {
+    "attrs": {
+      "assets/ambient.txt": {
+        "compression": 0,
+        "offset": 0,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100644"
+      },
+      "tools/verify.sh": {
+        "compression": 0,
+        "offset": 208,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100644"
+      }
+    },
+    "byte_delta_offsets": [
+      372
+    ],
+    "bytes": 415,
+    "member_sha256": {
+      "assets/ambient.txt": "dde467327e34718f6121078e7fc623a6221799395f31bd03ecd2b9d66621cbcb",
+      "tools/verify.sh": "9ab8fabc8c72bfa0416414631e26bd71b01f9dfae98dcf4656b1e2d78307876a"
+    },
+    "order": [
+      "assets/ambient.txt",
+      "tools/verify.sh"
+    ],
+    "same_member_payload": true,
+    "sha256": "2b1a5ed4bdfb66a563b815f52f3316a1f1a09804b11a6089b4694d94c78c1293"
+  },
+  "normalized_from_reversed_input": {
+    "attrs": {
+      "assets/ambient.txt": {
+        "compression": 0,
+        "offset": 0,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100644"
+      },
+      "tools/verify.sh": {
+        "compression": 0,
+        "offset": 208,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100755"
+      }
+    },
+    "byte_delta_offsets": null,
+    "bytes": 415,
+    "member_sha256": {
+      "assets/ambient.txt": "dde467327e34718f6121078e7fc623a6221799395f31bd03ecd2b9d66621cbcb",
+      "tools/verify.sh": "9ab8fabc8c72bfa0416414631e26bd71b01f9dfae98dcf4656b1e2d78307876a"
+    },
+    "order": [
+      "assets/ambient.txt",
+      "tools/verify.sh"
+    ],
+    "same_member_payload": true,
+    "sha256": "9867081469742b79027c654b3e91942b395d687f9ae2ac7ee3e13c936b2fe4b6"
+  },
+  "order_only": {
+    "attrs": {
+      "assets/ambient.txt": {
+        "compression": 0,
+        "offset": 60,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100644"
+      },
+      "tools/verify.sh": {
+        "compression": 0,
+        "offset": 0,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100755"
+      }
+    },
+    "byte_delta_offsets": null,
+    "bytes": 415,
+    "member_sha256": {
+      "assets/ambient.txt": "dde467327e34718f6121078e7fc623a6221799395f31bd03ecd2b9d66621cbcb",
+      "tools/verify.sh": "9ab8fabc8c72bfa0416414631e26bd71b01f9dfae98dcf4656b1e2d78307876a"
+    },
+    "order": [
+      "tools/verify.sh",
+      "assets/ambient.txt"
+    ],
+    "same_member_payload": true,
+    "sha256": "c6840aedf68110a971a32f4a629b1c9f5ada987c9c83d1210f50562b8337b8e7"
+  },
+  "payload_changed": {
+    "attrs": {
+      "assets/ambient.txt": {
+        "compression": 0,
+        "offset": 0,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100644"
+      },
+      "tools/verify.sh": {
+        "compression": 0,
+        "offset": 208,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100755"
+      }
+    },
+    "byte_delta_offsets": null,
+    "bytes": 415,
+    "member_sha256": {
+      "assets/ambient.txt": "18f25a4feb073b939c0b5986a7c9ac11819bac61d4dbba403d4c485b390205b8",
+      "tools/verify.sh": "9ab8fabc8c72bfa0416414631e26bd71b01f9dfae98dcf4656b1e2d78307876a"
+    },
+    "order": [
+      "assets/ambient.txt",
+      "tools/verify.sh"
+    ],
+    "same_member_payload": false,
+    "sha256": "66bc3ab2ea871a22fe781602a424a4a29bea5e9f112032bfb7d2bb02e24c8394"
+  },
+  "timestamp_only": {
+    "attrs": {
+      "assets/ambient.txt": {
+        "compression": 0,
+        "offset": 0,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "unix_mode": "0o100644"
+      },
+      "tools/verify.sh": {
+        "compression": 0,
+        "offset": 208,
+        "time": [
+          2026,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        "unix_mode": "0o100755"
+      }
+    },
+    "byte_delta_offsets": [
+      218,
+      344
+    ],
+    "bytes": 415,
+    "member_sha256": {
+      "assets/ambient.txt": "dde467327e34718f6121078e7fc623a6221799395f31bd03ecd2b9d66621cbcb",
+      "tools/verify.sh": "9ab8fabc8c72bfa0416414631e26bd71b01f9dfae98dcf4656b1e2d78307876a"
+    },
+    "order": [
+      "assets/ambient.txt",
+      "tools/verify.sh"
+    ],
+    "same_member_payload": true,
+    "sha256": "0b1c6fb3d695b771768bef58e6d623d4cf3faab656bcf0e527d6f279ca692912"
+  }
+}
